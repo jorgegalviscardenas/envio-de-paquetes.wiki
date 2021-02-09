@@ -1,3 +1,3 @@
 *Modelo Relacional*
 
-[![N|Solid](img.jpeg)](https://drive.google.com/file/d/1Bu1XktUeEWOD2tWqj9s6AGYKxLm0x4g_/view?usp=sharing)
+[![N|Solid](img.png)](https://github.com/jorgegalviscardenas/envio-de-paquetes/blob/master/documentaci%C3%B3n/Modelo%20entidad%20relaci%C3%B3n.V1.1.png)
