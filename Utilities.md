@@ -1,2 +1,2 @@
-> 1. Hola
+* > 1. Hola
 2. Como estás
